@@ -20,9 +20,9 @@ and bundled in the [bloodborne-mac](https://github.com/bloodborne-native/bloodbo
 - [Runtime stability](https://github.com/bloodborne-native/bloodborne-runtime/wiki/Stability).
 
 Save-manager stages completed: **1/4 (25%)** `█████░░░░░░░░░░░░░░░`
-This counts completed stages, not estimated development time. Character previews, trophy
-collection and save editing are still in development. Documentation describes development
-main; these launcher features are included in 0.6.0.
+This counts completed stages, not estimated development time. Character previews and save editing remain planned. Local trophy tracking is implemented
+on development main after 0.6.0; the release still shows the trophy development badge.
+Documentation describes development main.
 
 The launcher in 0.6.0 checks stable app releases on GitHub. See [New-version
 notifications](Updates) for automatic checks, the release banner and manual checks.
