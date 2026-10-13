@@ -21,3 +21,6 @@ Save-manager stages completed: **1/4 (25%)** `█████░░░░░░�
 This counts completed stages, not estimated development time. Character previews, trophy
 collection and save editing are still in development. Documentation describes development
 main; released v0.5.1 does not include these launcher features.
+
+The development launcher now checks stable app releases on GitHub. See [New-version
+notifications](Updates) for automatic checks, the release banner and manual checks.
