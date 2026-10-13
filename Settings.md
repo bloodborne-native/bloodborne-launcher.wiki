@@ -27,3 +27,6 @@ stay in Advanced because they are used for troubleshooting the renderer; ordinar
 resolution remains in Graphics.
 
 See [New-version notifications](Updates) for automatic and manual release checks.
+
+On development main, **Advanced → Launcher → Trophy notifications** enables the
+macOS trophy overlay. It defaults off while overhead checks remain open.
