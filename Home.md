@@ -2,6 +2,8 @@
 
 The independent launcher for [bloodborne-native](https://github.com/bloodborne-native).
 macOS game integration works today; Windows and Linux integration are planned.
+Its source is maintained in [bloodborne-launcher](https://github.com/bloodborne-native/bloodborne-launcher)
+and bundled in the [bloodborne-mac](https://github.com/bloodborne-native/bloodborne-mac) app.
 
 ## Player guides
 
