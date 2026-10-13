@@ -1,8 +1,6 @@
 # Profiles and saves
 
-Source: [docs/SAVES.md](https://github.com/bloodborne-native/bloodborne-launcher/blob/main/docs/SAVES.md).
-
-This feature is in the development launcher; v0.5.1 does not include it.
+Profile and save management is included in 0.6.0.
 
 ## Your first profile
 

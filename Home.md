@@ -20,7 +20,7 @@ macOS game integration works today; Windows and Linux integration are planned.
 Save-manager stages completed: **1/4 (25%)** `█████░░░░░░░░░░░░░░░`
 This counts completed stages, not estimated development time. Character previews, trophy
 collection and save editing are still in development. Documentation describes development
-main; released v0.5.1 does not include these launcher features.
+main; these launcher features are included in 0.6.0.
 
-The development launcher now checks stable app releases on GitHub. See [New-version
+The launcher in 0.6.0 checks stable app releases on GitHub. See [New-version
 notifications](Updates) for automatic checks, the release banner and manual checks.
