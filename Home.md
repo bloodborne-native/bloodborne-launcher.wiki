@@ -24,3 +24,6 @@ main; these launcher features are included in 0.6.0.
 
 The launcher in 0.6.0 checks stable app releases on GitHub. See [New-version
 notifications](Updates) for automatic checks, the release banner and manual checks.
+
+[App 0.6.0](https://github.com/bloodborne-native/bloodborne-mac/releases/tag/v0.6.0) is published with the new launcher, profiles/saves, changelog notices
+and accepted runtime fixes. Release CI passed; its Apple Silicon DMG is available.
