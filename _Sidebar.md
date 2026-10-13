@@ -7,3 +7,5 @@
 - [Launcher lifecycle](Launcher-lifecycle)
 - [Save manager roadmap](Save-manager)
 - [Credits and licenses](Credits-and-licenses)
+
+- [Notification overlay design](Overlay)
