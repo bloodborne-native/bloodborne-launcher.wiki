@@ -11,10 +11,10 @@ Troubleshooting, experimental runtime controls and debug tools belong in Advance
 | Controls | Controller selection and controller/keyboard bindings |
 | Game | Game language, skipping intro videos and the active profile's save-folder location |
 | Profiles | Create, select, rename and delete identities |
-| Saves | Active save information, backup/restore and backup-folder location |
+| Saves | Active save information and dated backup/restore list |
 | Mods | Mod loading, load order and mod-folder location |
 | Patches | Third-party patches and their folder |
-| Advanced | Launcher language and hiding during gameplay; new-version checks and release links; experimental draw pipeline, readbacks, preupload and live resolution; free camera/debug menu, logs, profiling, extra environment variables and launcher data-folder location |
+| Advanced | Launcher language and hiding during gameplay; new-version checks and release links; experimental draw pipeline, readbacks, preupload and live resolution; free camera/debug menu, logs, profiling, extra environment variables and launcher data-folder and backup-folder locations |
 | Log | Game output |
 
 The Home frame-rate shortcut opens Graphics. Save folders remain owned by profiles: the Game
