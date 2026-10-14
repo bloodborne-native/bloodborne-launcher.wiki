@@ -30,3 +30,7 @@ See [New-version notifications](Updates) for automatic and manual release checks
 
 On development main, **Advanced → Launcher → Trophy notifications** enables the
 macOS trophy overlay. It defaults off while overhead checks remain open.
+
+On development main, Saves is a profile detail section rather than a sidebar tab. Open
+Profiles and click a name for Saves · Backups, or the trophy icon/count for the full trophy
+list. Opening details does not change the active profile.
