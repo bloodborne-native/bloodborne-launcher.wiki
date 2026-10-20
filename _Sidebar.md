@@ -1,11 +1,17 @@
-## Bloodborne launcher
+[Home](Home)
 
-- [Home](Home)
-- [Profiles and saves](Profiles-and-saves)
+**Documentation**
+
 - [Settings](Settings)
-- [New-version notifications](Updates)
-- [Launcher lifecycle](Launcher-lifecycle)
-- [Save manager roadmap](Save-manager)
+- [Profiles, saves and the database](Save-manager)
+- [While the game runs](Launcher-lifecycle)
+- [Trophy notifications](Trophy-notifications)
+- [Updates](Updates)
 - [Credits and licenses](Credits-and-licenses)
 
-- [Notification overlay design](Overlay)
+**Repositories**
+
+- [bloodborne-mac](https://github.com/bloodborne-native/bloodborne-mac) ([wiki](https://github.com/bloodborne-native/bloodborne-mac/wiki))
+- [bloodborne-runtime](https://github.com/bloodborne-native/bloodborne-runtime) ([wiki](https://github.com/bloodborne-native/bloodborne-runtime/wiki))
+- [bloodborne-recomp](https://github.com/bloodborne-native/bloodborne-recomp) ([wiki](https://github.com/bloodborne-native/bloodborne-recomp/wiki))
+- [bloodborne-launcher](https://github.com/bloodborne-native/bloodborne-launcher) ([wiki](https://github.com/bloodborne-native/bloodborne-launcher/wiki))

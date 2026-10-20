@@ -1,10 +1,8 @@
 # Credits and license
 
-Source: [docs/CREDITS.md](https://github.com/bloodborne-native/bloodborne-launcher/blob/main/docs/CREDITS.md).
-
 The launcher was developed in [bloodborne-mac](https://github.com/bloodborne-native/bloodborne-mac)
 and extracted into this repository with its launcher history on 2026-10-12. It is licensed under
-GPL-2.0-or-later; see [LICENSE](https://github.com/bloodborne-native/bloodborne-launcher/blob/main/LICENSE).
+GPL-2.0-or-later; see [LICENSE](https://github.com/bloodborne-native/bloodborne-launcher/tree/main/LICENSE).
 
 The runtime it launches is built on [bbport](https://github.com/deadinside28/bloodborne_pc) by
 deadinside28 and [shadPS4](https://github.com/shadps4-emu/shadPS4). Their credits and the additional
