@@ -8,7 +8,7 @@ These pages are for working on the launcher.
 - [Profiles, saves and the database](Save-manager): ownership, storage, backups, recovery,
   trophies, edited saves and the save-editor roadmap.
 - [The launcher while the game runs](Launcher-lifecycle): hiding to the menu bar, the tray menu.
-- [Trophy notifications](Trophy-notifications): the notification helper.
+- [Trophy notifications](Trophy-notifications): the game's overlay and the launcher's tracking role.
 - [New-version notifications](Updates)
 - [Credits and license](Credits-and-licenses)
 
