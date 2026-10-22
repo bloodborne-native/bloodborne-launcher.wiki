@@ -65,3 +65,8 @@ Grade emblems use the existing lucide-react dependency; the notification styling
 The game displays notifications in its own ImGui overlay using a copy of the reviewed public
 catalog. The launcher keeps the unlock history and trophy list; no separate notification
 window or helper is packaged.
+The base HP and stamina progression values used when editing Vitality or Endurance were checked
+against the public [Bloodborne Wiki Vitality](https://www.bloodborne-wiki.com/2015/05/vitality.html)
+and [Endurance](https://www.bloodborne-wiki.com/2015/05/endurance.html) tables
+([CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)). No wiki text or game data files
+are included.
