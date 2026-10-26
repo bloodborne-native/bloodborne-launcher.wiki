@@ -12,4 +12,6 @@ These pages are for working on the launcher.
 - [New-version notifications](Updates)
 - [Credits and license](Credits-and-licenses)
 
-The stack, conventions and commands are in the [README](https://github.com/bloodborne-native/bloodborne-launcher/blob/main/README.md).
+The stack, conventions, commands, and the platforms and screen sizes (system differences in
+`platform.rs`, texts that never name a system, the narrow-screen layout) are in the
+[README](https://github.com/bloodborne-native/bloodborne-launcher/blob/main/README.md).
