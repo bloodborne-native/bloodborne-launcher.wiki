@@ -2,13 +2,15 @@
 
 **Documentation**
 
-- [Settings](Settings)
-- [Profiles, saves and the database](Save-manager)
-- [While the game runs](Launcher-lifecycle)
-- [Trophy notifications](Trophy-notifications)
-- [Recompiled code](Recompiled-code)
-- [Updates](Updates)
 - [Credits and licenses](Credits-and-licenses)
+- [Launcher lifecycle](Launcher-lifecycle)
+- [Pages](Pages)
+- [Recompiled code](Recompiled-code)
+- [Save editor](Save-editor)
+- [Save manager](Save-manager)
+- [Settings](Settings)
+- [Trophies](Trophies)
+- [Updates](Updates)
 
 **Repositories**
 
