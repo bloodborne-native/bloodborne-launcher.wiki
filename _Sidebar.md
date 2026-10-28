@@ -6,6 +6,7 @@
 - [Profiles, saves and the database](Save-manager)
 - [While the game runs](Launcher-lifecycle)
 - [Trophy notifications](Trophy-notifications)
+- [Recompiled code](Recompiled-code)
 - [Updates](Updates)
 - [Credits and licenses](Credits-and-licenses)
 

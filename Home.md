@@ -9,6 +9,7 @@ These pages are for working on the launcher.
   trophies, edited saves and the save-editor roadmap.
 - [The launcher while the game runs](Launcher-lifecycle): hiding to the menu bar, the tray menu.
 - [Trophy notifications](Trophy-notifications): the game's overlay and the launcher's tracking role.
+- [Recompiled code](Recompiled-code): building the recompiled library on the device, and using it.
 - [New-version notifications](Updates)
 - [Credits and license](Credits-and-licenses)
 
