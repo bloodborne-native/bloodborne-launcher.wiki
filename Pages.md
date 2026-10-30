@@ -21,7 +21,7 @@ move with it in all 20 locales.
 | Saves | `profiles/SavesPage`, `saves/` | The active profile's save set: its characters (name, level, attributes, Insight, Blood Echoes, playtime, journey), each with **Edit character** opening the save editor in place of the page ([Save editor](Save-editor)); **Create backup**, the folder, and the backups (each marked edited or original) with Restore ([Profiles and saves](Save-manager)) |
 | Trophies | `profiles/TrophiesPage` | The active profile's trophies by game, filtered and sorted ([Trophies](Trophies)) |
 | Profiles | `profiles/` | Every profile: use, rename, delete (with confirmation), and create a new one |
-| Online | `online/` | Online play on or off; the pool (Seamless Hunt or The Hunter's Dream); that pool's account (the Seamless Hunt password saved only after a warning, below), servers and UPnP. A warning when the active profile's save set is edited: it cannot go online |
+| Online | `online/` | Online play on or off; the pool (Seamless Hunt or The Hunter's Dream); that pool's account (The Hunter's Dream: sign in with Discord through a code approved on the server's page, `thd_account.rs`; the token is saved in a file of its own, `<data>/thd-token`, readable by the player's account alone (`thd_token.rs`; not in the database, its backups or `launcher.json`, and never sent to the page); Seamless Hunt: the password saved only after a warning, below), servers and UPnP. A warning when the active profile's save set is edited: it cannot go online |
 
 The Seamless Hunt password is saved only after the player accepts that it is stored unencrypted
 on this device, in a file of its own readable by their account alone (`online_password.rs`;
@@ -32,8 +32,8 @@ for it each time and it goes to that launch only.
 
 | Tab | Folder | What it holds |
 |---|---|---|
-| Graphics | `graphics/` | Aspect ratio (Auto, 4:3, 16:10, 16:9, 21:9, 32:9) and the output resolutions of that ratio, with the memory estimate; monitor, fullscreen, presentation; frame-rate mode and limit, FPS counter (size, position), the Metal HUD (macOS); upscaling (below), sharpening and its strength, object motion vectors; model detail; effects (all but SSR switch while the game runs) |
-| Controls | `controls/` | The controller, and controller and keyboard bindings with a reset |
+| Graphics | `graphics/` | Aspect ratio (Auto, 4:3, 16:10, 16:9, 21:9, 32:9) and the output resolutions of that ratio, with the memory estimate; monitor, fullscreen, presentation; frame-rate mode and limit, FPS counter (size, position), the Metal HUD (macOS); upscaling (below), sharpening and its strength, object motion vectors; model detail; effects (all but SSR switch while the game runs). iOS: Auto is the screen's own shape (the default), the resolutions go up to 540 lines (the address space), and there is no monitor, fullscreen, presentation, memory estimate or upscaling |
+| Controls | `controls/` | The on-screen controls on touch devices (Auto: while no controller is connected, On, Off; `BB_TOUCH_CONTROLS`), the controller, and controller and keyboard bindings with a reset |
 | Game | `game/` | The game's language, skipping the intro videos, the active profile's save folder |
 | Mods | `mods/` | Mods on or off, their folder, the list with each mod's switch and order |
 | Recompiled code | `recomp/` | Translated or recompiled game code, and building the library ([Recompiled code](Recompiled-code)) |
@@ -50,5 +50,5 @@ with a row that copies AMD's two files from the player's own DLL into the data f
 | Tab | Folder | What it holds |
 |---|---|---|
 | Patches | `patches/` | Third-party patches, their folder and switches |
-| Advanced | `advanced/` | Launcher: its language, hiding during gameplay ([lifecycle](Launcher-lifecycle)), trophy notifications ([Trophies](Trophies)); updates ([Updates](Updates)); performance: the renderer (macOS: native Metal by default, MoltenVK as a fallback), draw pipeline, readbacks, preupload, live resolution; diagnostics: free camera, debug menu, frame statistics, saving the log, crash diagnostics, GPU profiling, extra environment variables; the data and backup folders |
+| Advanced | `advanced/` | Launcher: its language, hiding during gameplay (not on iOS, where the game takes the app; [lifecycle](Launcher-lifecycle)), trophy notifications ([Trophies](Trophies)); updates ([Updates](Updates)); performance: the renderer (macOS: native Metal by default, MoltenVK as a fallback), draw pipeline, readbacks, preupload, live resolution (not on iOS); diagnostics: free camera, debug menu, frame statistics, saving the log, crash diagnostics, GPU profiling, extra environment variables; the data and backup folders |
 | Log | `log/` | The game's output, following it, copy, clear, and the logs folder |
