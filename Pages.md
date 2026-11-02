@@ -17,7 +17,7 @@ move with it in all 20 locales.
 
 | Tab | Folder | What it holds |
 |---|---|---|
-| Home | `home/` | A night-city picture with the title and Play; a row of buttons with the upscaler and render size, frame-rate mode, controller and mods, each opening its page; the last run's exit; the game card: the game's own tile from the player's dump (`sce_sys/icon0.png`, read when shown, never stored), title, region, version, whether The Old Hunters is included, whether the game can start (`game_check.rs`), and its folder |
+| Home | `home/` | A night-city picture with the title and Play; a row of buttons with Discord, the upscaler and render size, frame-rate mode, controller and mods, each opening its page; the last run's exit; the game card: the game's own tile from the player's dump (`sce_sys/icon0.png`, read when shown, never stored), title, region, version, whether The Old Hunters is included, whether the game can start (`game_check.rs`), and its folder |
 | Saves | `profiles/SavesPage`, `saves/` | The active profile's save set: its characters (name, level, attributes, Insight, Blood Echoes, playtime, journey), each with **Edit character** opening the save editor in place of the page ([Save editor](Save-editor)); **Create backup**, the folder, and the backups (each marked edited or original) with Restore ([Profiles and saves](Save-manager)) |
 | Trophies | `profiles/TrophiesPage` | The active profile's trophies by game, filtered and sorted ([Trophies](Trophies)) |
 | Profiles | `profiles/` | Every profile: use, rename, delete (with confirmation), and create a new one |
@@ -27,6 +27,14 @@ The Seamless Hunt password is saved only after the player accepts that it is sto
 on this device, in a file of its own readable by their account alone (`online_password.rs`;
 `<data>/online-password`, not in the database, its backups or `launcher.json`). Otherwise Play asks
 for it each time and it goes to that launch only.
+
+## About
+
+| Tab | Folder | What it holds |
+|---|---|---|
+| About | `about/` | What the project is and its goal, links (Discord, source code, reporting a problem, the guides, the roadmap), credits and the version |
+
+Links open in the browser through `open_link`, by name from a fixed list (`updates.rs`).
 
 ## Settings
 
