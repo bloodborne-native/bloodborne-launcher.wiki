@@ -1,5 +1,9 @@
 # The launcher while the game runs
 
+**Started by another program.** `--play` starts the game at once (shortcuts, scripted tests);
+`--game <folder>` (or `--game=<folder>`) first makes that folder the game folder, as if chosen on
+the Home tab. RecompLauncher starts the app with both (bloodborne-mac's `recomplauncher.json`).
+
 **Advanced → Launcher → Hide launcher during gameplay** (`hide_launcher`, on by default; applies
 at once, also during a game).
 
