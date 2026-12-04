@@ -7,6 +7,10 @@ the save feature: that page's [Stages](Save-manager#stages). The player's view i
 [Profiles and saves](https://github.com/bloodborne-native/bloodborne-mac/blob/main/docs/guide/saves.md)
 guide.
 
+Characters deleted in the game are not shown: the game clears the slot's byte in the profile
+(`userdata0010`, at 0x108c) and leaves the slot file. When the profile is missing or has another
+layout there (a byte other than 0 or 1), every slot file with a character is shown.
+
 ## What it edits
 
 | Section | What can change | Limits |
